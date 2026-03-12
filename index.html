@@ -3,46 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Entregable 1 - Simulador Carrito</title>
+  <title>Entregable 2 - Simulador de Carrito</title>
   <link rel="stylesheet" href="./css/styles.css" />
 </head>
-
 <body>
   <header class="hero">
     <div class="container">
-      <p class="badge">Cursada JavaScript · Entregable 1</p>
-      <h1>Simulador de Carrito</h1>
+      <p class="badge">JavaScript · Entrega 2</p>
+      <h1>Simulador de Carrito Interactivo</h1>
+      <div id="mensaje" class="mensaje"></div>
       <p class="subtitle">
-  Este simulador permite seleccionar productos de un catálogo y gestionar un carrito de compras:
-  agregar ítems, eliminar productos y finalizar la compra.
-</p>
-<p class="subtitle">
-  La interacción se realiza mediante cuadros de diálogo (prompt, confirm y alert) y los resultados
-  se visualizan en la consola del navegador (F12 → Console).
-</p>
-
-      <div class="actions">
-        <button class="btn" id="btnCatalogo">Ver catálogo</button>
-        <button class="btn" id="btnAgregar">Agregar producto</button>
-        <button class="btn" id="btnCarrito">Ver carrito (consola)</button>
-        <button class="btn btnDanger" id="btnEliminar">Eliminar producto</button>
-        <button class="btn btnOk" id="btnFinalizar">Finalizar compra</button>
-      </div>
-
-      <div class="hint">
-        <p><strong>Autor:</strong> Mariano Ottolini</p>
-        <p class="small">
-          Comisión 89570
-        </p>
-      </div>
+        Esta aplicación permite visualizar un catálogo de productos, agregarlos a un carrito,
+        eliminarlos y conservar la información mediante localStorage.
+      </p>
     </div>
   </header>
 
-  <footer class="footer">
-    <div class="container">
-      <span>Mariano Ottolini · 2026</span>
-    </div>
-  </footer>
+  <main class="container main-grid">
+    <section>
+      <h2>Catálogo</h2>
+      <div id="catalogo" class="productos"></div>
+    </section>
+
+    <section>
+      <h2>Carrito (<span id="contador">0</span>)</h2>
+      <div id="carrito" class="carrito"></div>
+
+      <div class="resumen">
+        <p>Total: <span id="total">$0</span></p>
+        <button id="btnVaciar" class="btn btnDanger">Vaciar carrito</button>
+      </div>
+    </section>
+  </main>
 
   <script src="./js/main.js"></script>
 </body>
